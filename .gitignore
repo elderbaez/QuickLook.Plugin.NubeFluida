@@ -1,0 +1,5 @@
+salida/
+target/
+*.log
+*.pdb
+/pruebas/datos/
